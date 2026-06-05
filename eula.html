@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>End User License Agreement — Reclaim</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg: #070D14;
+    --card: #0D1B2A;
+    --border: #1A3A55;
+    --neon: #00B4FF;
+    --green: #00E5A0;
+    --amber: #F59E0B;
+    --text: #E8F4FF;
+    --muted: #6B8FAD;
+    --dim: #1A3A55;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  .noise {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  }
+
+  .glow {
+    position: fixed; top: -200px; right: -100px;
+    width: 500px; height: 400px;
+    background: radial-gradient(ellipse, rgba(0,229,160,0.05) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .wrapper {
+    position: relative; z-index: 1;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 60px 32px 100px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--amber);
+    border: 1px solid var(--amber);
+    border-radius: 20px;
+    padding: 4px 14px;
+    margin-bottom: 24px;
+    opacity: 0.8;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--text);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 56px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--dim);
+  }
+
+  .subtitle span { color: var(--neon); }
+
+  .intro-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--amber);
+    border-radius: 0 12px 12px 0;
+    padding: 20px 24px;
+    margin-bottom: 48px;
+  }
+
+  .intro-box p {
+    color: var(--text);
+    font-size: 15px;
+    margin: 0;
+  }
+
+  section { margin-bottom: 48px; }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.25rem;
+    color: var(--neon);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: '';
+    display: block;
+    width: 3px;
+    height: 20px;
+    background: var(--neon);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  p strong { color: var(--text); font-weight: 500; }
+
+  ul {
+    list-style: none;
+    margin: 12px 0;
+  }
+
+  ul li {
+    color: var(--muted);
+    font-size: 15px;
+    padding: 6px 0 6px 20px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--neon);
+    font-size: 12px;
+    top: 8px;
+  }
+
+  .warning-box {
+    background: rgba(245, 158, 11, 0.06);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  .warning-box p {
+    margin: 0;
+    color: #F59E0B;
+    font-size: 14px;
+  }
+
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-top: 16px;
+  }
+
+  .contact-card a {
+    color: var(--neon);
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .footer {
+    margin-top: 80px;
+    padding-top: 32px;
+    border-top: 1px solid var(--dim);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-brand {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: var(--neon);
+  }
+
+  .footer p { font-size: 12px; color: var(--dim); margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="glow"></div>
+
+<div class="wrapper">
+
+  <div class="badge">LEGAL</div>
+  <h1>End User License Agreement</h1>
+  <p class="subtitle">Last updated: June 2026 &nbsp;·&nbsp; App: <span>Reclaim</span> &nbsp;·&nbsp; Version 1.0</p>
+
+  <div class="intro-box">
+    <p>By downloading or using Reclaim, you agree to be bound by this End User License Agreement ("EULA"). If you do not agree, do not install or use the app.</p>
+  </div>
+
+  <section>
+    <h2>1. License Grant</h2>
+    <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use Reclaim on Android devices that you own or control, solely for your personal, non-commercial purposes.</p>
+  </section>
+
+  <section>
+    <h2>2. Restrictions</h2>
+    <p>You may not:</p>
+    <ul>
+      <li>Copy, modify, or distribute the app or any portion of it</li>
+      <li>Reverse engineer, decompile, or disassemble the app</li>
+      <li>Rent, lease, or lend the app to any third party</li>
+      <li>Use the app for any commercial purpose or for any public display</li>
+      <li>Remove or alter any proprietary notices or labels on the app</li>
+      <li>Use the app in any way that violates applicable laws or regulations</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Intellectual Property</h2>
+    <p>Reclaim and all content, features, and functionality are owned by the developer and are protected by copyright and other intellectual property laws. This EULA does not grant you any rights to trademarks, service marks, or logos.</p>
+  </section>
+
+  <section>
+    <h2>4. How the App Works</h2>
+    <p>Reclaim uses Android's Accessibility Service API to detect when a blocked app is opened and displays a full-screen overlay. By enabling the Accessibility Service, you acknowledge that:</p>
+    <ul>
+      <li>The service monitors foreground app changes on your device</li>
+      <li>You can disable the service at any time via Android Settings</li>
+      <li>The app functions entirely locally — no data is sent externally</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Disclaimer of Warranties</h2>
+    <div class="warning-box">
+      <p>THE APP IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, OR THAT IT WILL SUCCESSFULLY BLOCK ALL TARGETED APPLICATIONS IN ALL CIRCUMSTANCES.</p>
+    </div>
+    <p>Some Android manufacturers (notably Xiaomi/MIUI, Huawei, Samsung) apply aggressive battery optimizations that may prevent the Accessibility Service from functioning reliably. We make no guarantees about behaviour on heavily customized Android skins.</p>
+  </section>
+
+  <section>
+    <h2>6. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of productivity, loss of data, or any other damages arising from your use or inability to use the app.</p>
+    <p>Our total liability to you for any claims arising from this EULA or your use of the app shall not exceed the amount you paid for the app (which, if the app is free, is zero).</p>
+  </section>
+
+  <section>
+    <h2>7. User Responsibilities</h2>
+    <p>You are solely responsible for:</p>
+    <ul>
+      <li>Ensuring the app is appropriate for your use case</li>
+      <li>Any consequences of enabling or disabling the Accessibility Service</li>
+      <li>Not using the app on devices you do not own without permission</li>
+      <li>Complying with all applicable laws in your jurisdiction</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Termination</h2>
+    <p>This license is effective until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any term of this EULA. Upon termination, you must cease all use of the app and delete it from your devices.</p>
+  </section>
+
+  <section>
+    <h2>9. Updates</h2>
+    <p>We may release updates to the app from time to time. Updates may add, modify, or remove features. Continued use of the app after an update constitutes acceptance of the updated EULA.</p>
+  </section>
+
+  <section>
+    <h2>10. Governing Law</h2>
+    <p>This EULA shall be governed by and construed in accordance with applicable law. Any disputes arising under this EULA shall be subject to the exclusive jurisdiction of the competent courts.</p>
+  </section>
+
+  <section>
+    <h2>11. Severability</h2>
+    <p>If any provision of this EULA is held to be invalid or unenforceable, the remaining provisions will continue in full force and effect.</p>
+  </section>
+
+  <section>
+    <h2>12. Contact</h2>
+    <p>Questions or concerns about this EULA:</p>
+    <div class="contact-card">
+      <a href="mailto:legal@reclaimapp.io">legal@reclaimapp.io</a>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div class="footer-brand">Reclaim</div>
+    <p>© 2026 Reclaim. All rights reserved.</p>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — Reclaim</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg: #070D14;
+    --card: #0D1B2A;
+    --border: #1A3A55;
+    --neon: #00B4FF;
+    --green: #00E5A0;
+    --text: #E8F4FF;
+    --muted: #6B8FAD;
+    --dim: #1A3A55;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  .noise {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  }
+
+  .glow {
+    position: fixed; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 400px;
+    background: radial-gradient(ellipse, rgba(0,180,255,0.06) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .wrapper {
+    position: relative; z-index: 1;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 60px 32px 100px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--green);
+    border: 1px solid var(--green);
+    border-radius: 20px;
+    padding: 4px 14px;
+    margin-bottom: 24px;
+    opacity: 0.8;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--text);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 56px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--dim);
+  }
+
+  .subtitle span {
+    color: var(--neon);
+  }
+
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.25rem;
+    color: var(--neon);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: '';
+    display: block;
+    width: 3px;
+    height: 20px;
+    background: var(--neon);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  p strong {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .highlight-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    border-radius: 0 12px 12px 0;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+
+  .highlight-box p {
+    margin: 0;
+    color: var(--text);
+    font-size: 15px;
+  }
+
+  ul {
+    list-style: none;
+    margin: 12px 0;
+  }
+
+  ul li {
+    color: var(--muted);
+    font-size: 15px;
+    padding: 6px 0 6px 20px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--neon);
+    font-size: 12px;
+    top: 8px;
+  }
+
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-top: 16px;
+  }
+
+  .contact-card a {
+    color: var(--neon);
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .footer {
+    margin-top: 80px;
+    padding-top: 32px;
+    border-top: 1px solid var(--dim);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+    gap: 12px;
+  }
+
+  .footer-brand {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: var(--neon);
+  }
+
+  .footer p {
+    font-size: 12px;
+    color: var(--dim);
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="glow"></div>
+
+<div class="wrapper">
+
+  <div class="badge">LEGAL</div>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Last updated: June 2026 &nbsp;·&nbsp; App: <span>Reclaim</span> &nbsp;·&nbsp; Version 1.0</p>
+
+  <div class="highlight-box">
+    <p>
+      <strong>Short version:</strong> Reclaim collects no personal data, sends nothing to any server, and has no internet access. Everything stays on your device.
+    </p>
+  </div>
+
+  <section>
+    <h2>1. Who We Are</h2>
+    <p>Reclaim is an Android application designed to help users reduce screen time by blocking distracting apps during focus sessions. It is developed and maintained as an independent project.</p>
+  </section>
+
+  <section>
+    <h2>2. Information We Collect</h2>
+    <p><strong>We collect nothing.</strong> Reclaim does not collect, store, transmit, or share any personal information whatsoever.</p>
+    <p>Specifically, Reclaim does not collect:</p>
+    <ul>
+      <li>Personal identifiers (name, email, phone number)</li>
+      <li>Location data</li>
+      <li>Device identifiers or hardware information</li>
+      <li>Usage statistics or analytics</li>
+      <li>App usage patterns or browsing history</li>
+      <li>Contacts, messages, or any other personal content</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Local Data Storage</h2>
+    <p>Reclaim stores the following data <strong>locally on your device only</strong>, using Android SharedPreferences:</p>
+    <ul>
+      <li>Your list of blocked apps</li>
+      <li>Your blocking session start time</li>
+      <li>Your custom block message (if set)</li>
+      <li>Whether blocking is currently enabled</li>
+    </ul>
+    <p>This data never leaves your device. It is not backed up to any cloud service by Reclaim. It is deleted permanently when you uninstall the app or clear app data.</p>
+  </section>
+
+  <section>
+    <h2>4. Permissions Explained</h2>
+    <p>Reclaim requests the following Android permissions:</p>
+    <ul>
+      <li><strong>Accessibility Service</strong> — detects which app is in the foreground so we can block it. We do not read screen content, keystrokes, or any other data.</li>
+      <li><strong>Display Over Other Apps</strong> — shows the blocking screen on top of blocked apps.</li>
+      <li><strong>Receive Boot Completed</strong> — awareness of device restart so the service description is accurate.</li>
+    </ul>
+    <p>Reclaim does <strong>not</strong> request internet, camera, microphone, contacts, location, or storage permissions.</p>
+  </section>
+
+  <section>
+    <h2>5. Third-Party Services</h2>
+    <p>Reclaim uses no third-party SDKs, analytics libraries, advertising networks, or crash reporting tools. There are no trackers of any kind embedded in the app.</p>
+  </section>
+
+  <section>
+    <h2>6. Children's Privacy</h2>
+    <p>Reclaim does not knowingly collect any data from anyone, including children under the age of 13. Since we collect no data at all, there is no special risk to children's privacy.</p>
+  </section>
+
+  <section>
+    <h2>7. Changes to This Policy</h2>
+    <p>If we ever change this privacy policy in a meaningful way, we will update the "Last updated" date at the top of this page and notify users via a Play Store update note.</p>
+  </section>
+
+  <section>
+    <h2>8. Contact</h2>
+    <p>Questions about this policy? Reach out:</p>
+    <div class="contact-card">
+      <a href="mailto:privacy@reclaimapp.io">privacy@reclaimapp.io</a>
+    </div>
+  </section>
+
+  <div class="footer">
+    <div class="footer-brand">Reclaim</div>
+    <p>© 2026 Reclaim. All rights reserved.</p>
+  </div>
+
+</div>
+</body>
+</html>
